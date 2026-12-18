@@ -1,0 +1,18 @@
+# This repo is public and shows on my GitHub profile.
+# Allow-list: everything is ignored unless a line below lets it in.
+# To publish a new file, add its own `!path` line here on purpose.
+*
+!.gitignore
+!README.md
+
+# The sky: the two pictures and the automation that redraws them.
+# A folder needs its own line before a file inside it can be let in.
+!assets/
+!assets/sky-dark.svg
+!assets/sky-light.svg
+!scripts/
+!scripts/draw.mjs
+!scripts/draw.test.mjs
+!.github/
+!.github/workflows/
+!.github/workflows/sky.yml
