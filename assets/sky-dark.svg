@@ -46,7 +46,7 @@ text{font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",
 </style>
 <defs>
 <clipPath id="card"><rect width="880" height="340" rx="12"/></clipPath>
-<clipPath id="lit"><path d="M744 62A38 38 0 0 1 744 138A14.43 38 0 0 1 744 62Z"/></clipPath>
+<clipPath id="lit"><path d="M744 62A38 38 0 0 1 744 138A21.31 38 0 0 1 744 62Z"/></clipPath>
 <linearGradient id="trail" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="46" y2="-20"><stop offset="0" stop-color="#dfe6ff"/><stop offset="1" stop-color="#dfe6ff" stop-opacity="0"/></linearGradient>
 </defs>
 <g clip-path="url(#card)">
@@ -56,7 +56,7 @@ text{font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",
 <g fill="#1a2558"><g class="c0"><g transform="translate(380 28)"><rect y="10" width="120" height="14" rx="7"/><rect x="24" width="64" height="16" rx="8"/><rect x="56" y="20" width="84" height="10" rx="5"/></g></g><g class="c1"><g transform="translate(612 146)"><rect y="8" width="96" height="11.200000000000001" rx="5.6000000000000005"/><rect x="19.200000000000003" width="51.2" height="12.8" rx="6.4"/><rect x="44.800000000000004" y="16" width="67.2" height="8" rx="4"/></g></g><g class="c2"><g transform="translate(118 10)"><rect y="7" width="84" height="9.799999999999999" rx="4.8999999999999995"/><rect x="16.799999999999997" width="44.8" height="11.2" rx="5.6"/><rect x="39.199999999999996" y="14" width="58.8" height="7" rx="3.5"/></g></g></g>
 <g class="rise">
 <circle cx="744" cy="100" r="38" fill="#1a2356"/>
-<path d="M744 62A38 38 0 0 1 744 138A14.43 38 0 0 1 744 62Z" fill="#fff0c2"/>
+<path d="M744 62A38 38 0 0 1 744 138A21.31 38 0 0 1 744 62Z" fill="#fff0c2"/>
 <g clip-path="url(#lit)" fill="#ead7a0"><circle cx="732" cy="87" r="7"/><circle cx="758" cy="104" r="9"/><circle cx="738" cy="118" r="5"/><circle cx="763" cy="81" r="4"/></g>
 </g>
 <g class="shoot"><path d="M0 0L46-20" stroke="url(#trail)" stroke-width="2" stroke-linecap="round"/></g>
